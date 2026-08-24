@@ -28,6 +28,7 @@ A feature-rich, self-hosted Discord Ticket System built with **Discord.js v14**.
 2. Open your terminal inside the project directory and install dependencies:
    ```bash
    npm install
+3. Rename the provided `.env.example` file to `.env` and fill in your bot token, client ID, and log channel ID.
 
 ## 📄 License & Credits
 
